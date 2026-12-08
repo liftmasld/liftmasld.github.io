@@ -356,11 +356,11 @@ function calculateLIFT() {
 
   clearError();
 
-  if (getNumber("ast") === null) {
-    showError("AST is the only required clinical input.");
-    document.getElementById("result").classList.add("hidden");
-    return;
-  }
+   if (getNumber("ast") === null || getNumber("platelets") === null) {
+     showError("AST and platelet count are the only required clinical inputs.");
+     document.getElementById("result").classList.add("hidden");
+     return;
+   }
 
 
   if (MODEL === null) {
