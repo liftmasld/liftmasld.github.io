@@ -357,9 +357,8 @@ function calculateLIFT() {
   clearError();
 
   if (getNumber("ast") === null) {
-    showError("AST is the only required input.");
+    showError("AST is the only required clinical input.");
     document.getElementById("result").classList.add("hidden");
-    document.getElementById("ast").focus();
     return;
   }
 
