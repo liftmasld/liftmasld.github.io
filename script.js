@@ -356,6 +356,13 @@ function calculateLIFT() {
 
   clearError();
 
+  if (getNumber("ast") === null) {
+    showError("AST is the only required input.");
+    document.getElementById("result").classList.add("hidden");
+    document.getElementById("ast").focus();
+    return;
+  }
+
 
   if (MODEL === null) {
 
